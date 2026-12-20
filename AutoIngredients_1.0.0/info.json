@@ -1,0 +1,11 @@
+{
+  "name": "AutoIngredients",
+  "version": "1.0.0",
+  "title": "Auto Ingredients",
+  "author": "savva",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ],
+  "description": "Request recipe ingredients in your inventory, logistic chests or space platform hubs. Choose a recipe, merge matching requests and optionally include fluids in barrels. Works without Space Age."
+}

@@ -1,0 +1,10 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-20
+  Features:
+    - Request direct recipe ingredients in personal logistics, requester chests, buffer chests and space platform hubs.
+    - Preview alternate recipes, including byproducts and returned ingredients.
+    - Fill free slots from the selected position or the start of the group and merge matching requests in place.
+    - Optionally request fluids in barrels.
+  Locale:
+    - Available in ten languages.
