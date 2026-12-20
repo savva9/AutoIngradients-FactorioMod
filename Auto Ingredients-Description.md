@@ -38,6 +38,6 @@ For **100 uranium-238**, the picker shows the ingredients for each recipe and wa
 
 New ingredients fill free slots from the one you selected, skipping occupied slots. Turn on **Fill from the first slot** to fill earlier gaps instead. Both settings are per player and off by default.
 
-![Auto Ingredients settings with Request fluids in barrels and Fill from the first slot both unchecked](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/main/screenshots/settings.png)
+![Auto Ingredients settings with Request fluids in barrels and Fill from the first slot both unchecked](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/50481b893c0a4bc7ff8b365ae5bdfab864fbc250/screenshots/settings.png)
 
 **Factorio 2.1 · No DLC required.** Supports personal logistics, requester chests and buffer chests. With Space Age, you can also request ingredients in a space platform hub.
