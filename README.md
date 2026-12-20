@@ -2,56 +2,46 @@
 
 <img src="AutoIngredients_1.0.0/thumbnail.png" alt="Auto Ingredients" width="112" align="right">
 
-[Download Auto Ingredients 1.0.0](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/main/AutoIngredients_1.0.0.zip) · [Changelog](AutoIngredients_1.0.0/changelog.txt) · [MIT License](LICENSE)
+Auto Ingredients is a Factorio 2.1 mod that converts a new logistic request into requests for the recipe’s direct ingredients. It works in personal logistics, requester chests and buffer chests. With Space Age, you can also use it in a space platform hub.
 
-**Auto Ingredients turns a single logistic request into a shopping list for the recipe.** Choose the item and how many you want to craft. The mod calculates the ingredients and adds them to the same logistic group.
+[Download v1.0.0](https://github.com/savva9/AutoIngradients-FactorioMod/releases/download/v1.0.0/AutoIngredients_1.0.0.zip) · [Changelog](AutoIngredients_1.0.0/changelog.txt) · [MIT license](LICENSE)
 
-Works in **Factorio 2.1** with or without Space Age.
+## Install and try it
 
-## Installation
+1. Download **AutoIngredients_1.0.0.zip** from the release. Keep the archive intact and place it in your Factorio mods folder. The default Windows location is `%APPDATA%\Factorio\mods`.
+2. Restart Factorio and check that **Auto Ingredients** is enabled in **Mods**.
+3. Click **Ingredient requests** on the shortcut bar. Look for the gear with three arrows. The button stays highlighted while the mode is on.
+4. Add a new request in an empty slot, set a positive minimum and confirm. Toggle the shortcut off when you want to request finished items again.
 
-1. Download **AutoIngredients_1.0.0.zip** using the link above.
-2. Put the unopened ZIP in your Factorio mods folder. On Windows, open `%APPDATA%\Factorio\mods` in File Explorer.
-3. Restart Factorio and check that **Auto Ingredients** is enabled in **Mods**.
+## What changes in the group
 
-The GitHub **Download ZIP** button packages the entire repository. Use the mod archive linked above for installation.
+These examples use standard recipes. The numbers are request quantities.
 
-## Examples
+| Where | New request | Result |
+| --- | --- | --- |
+| Personal inventory | 10 transport belts | 5 iron plates and 5 iron gear wheels. An existing request for 20 matching iron plates increases to 25. |
+| Requester chest | 10 processing units | 200 electronic circuits and 20 advanced circuits. With barrel requests enabled, the group also requests 1 sulfuric acid barrel. |
 
-### Personal inventory
+The mod expands one recipe level. For example, the circuits in the second row stay as circuits. Matching requests in the same group increase in place when the item and exact quality match.
 
-Want to handcraft **10 transport belts**? Open your inventory and add a personal logistic request for 10 belts. With the standard recipe, each craft makes two belts, so your robots will bring **5 iron plates** and **5 iron gear wheels**. If the group already requests 20 iron plates, that request increases to 25 in the same slot.
+## Per-player settings
 
-### Requester chest
+| Setting | Default | Effect when enabled |
+| --- | --- | --- |
+| **Fill from the first slot** | Off | Start at the first free slot in the group. Otherwise, start at the slot you selected. Both modes skip occupied slots. |
+| **Request fluids in barrels** | Off | Request whole, normal-quality barrels for supported fluids, rounding up. Other fluids are skipped. |
 
-To supply an assembling machine, request **10 processing units** in a requester chest. The standard recipe gives you requests for **200 electronic circuits** and **20 advanced circuits**. Enable barrel requests to include **1 barrel of sulfuric acid**. You will need to empty the barrel before feeding the acid into the machine.
+## Recipe selection
 
-## How to use
+When multiple researched recipes have requestable ingredients, the picker previews each option. The new slot stays empty until you choose. **Keep original request** restores the finished item. **Cancel** leaves the slot empty.
 
-1. Click **Ingredient requests** on the shortcut bar (the gear with three arrows). If the button is hidden, use the shortcut bar’s three-dot menu.
-2. Add a new request in personal logistics, a requester chest or a buffer chest. Choose the item and quantity. If Quality is enabled, you can also select a quality.
-3. Confirm with the green checkmark. If several researched recipes have requestable ingredients, pick a recipe to replace the item in the same group. A single eligible recipe is applied immediately.
+- A single eligible recipe normally applies immediately. Recipes that return no net gain of the requested item still prompt for confirmation.
+- When no recipe is unlocked, the mod tries one fallback recipe. If it finds no requestable ingredients, it keeps the original request.
+- Calculations use average output for random products. Actual yields can vary. For recipes that consume and return the requested item, the calculation assumes that returned inputs are reused.
 
-The shortcut stays highlighted while the mode is active. Toggle it off to request finished items again. Each player controls their own mode.
+## Source and tests
 
-## How quantities work
-
-- The mod accounts for recipe output and rounds each ingredient up to a whole item. For example, 5 copper cables require 3 copper plates.
-- Only one recipe level is expanded. A request for processing units stops at circuits, even if you can craft those circuits yourself.
-- By default, new ingredients fill free slots in recipe order starting at the selected slot. Enable **Fill from the first slot** in the per-player mod settings to use the earliest free slots in the group. Both modes skip occupied slots and leave existing requests in place.
-- Ingredient quality follows the recipe. If the same item and quality are already requested in that group, the new quantity is added to the existing request.
-- The recipe picker shows the quantities each option would add. For example, enable barrels and request solid fuel to compare light oil, heavy oil and petroleum gas. The new slot stays empty during selection. Choose **Keep original request** to request the finished item, or **Cancel** to leave the slot empty.
-- Secondary products count too. For uranium processing, quantities use the average yield, so actual output can vary.
-- For Kovarex enrichment, the calculation assumes you reuse returned inputs. Producing 10 extra uranium-235 requires 40 uranium-235 to start and 32 uranium-238. When you select uranium-238 instead, the picker warns that this process consumes more than it returns. In that case the quantity refers to gross output.
-- If no recipe is unlocked, the mod falls back to a single known recipe, preferring one with the same internal name as the item.
-- If there are no ingredients that can be requested, the original request stays in place.
-
-## Fluids
-
-Fluids are skipped by default. Under **Settings → Mod settings → Per player → Auto Ingredients**, enable **Request fluids in barrels** to request filled barrels of normal quality. Quantities round up to full barrels. Fluids without a supported filling recipe are skipped.
-
-## Compatibility
-
-The same ZIP works with or without Space Age. With Space Age enabled, you can also use the shortcut in a space platform hub. New ingredient requests inherit the original import planet.
-
-Available in English, Russian, German, French, Spanish, Polish, Ukrainian, Brazilian Portuguese, Simplified Chinese and Japanese.
+- [Recipe calculations](AutoIngredients_1.0.0/ingredients.lua) cover outputs, quality and barrel conversion.
+- [Request handling](AutoIngredients_1.0.0/control.lua) controls slot placement and merging.
+- [Recipe picker](AutoIngredients_1.0.0/picker.lua) handles previews and selection.
+- [Test instructions](tests/README.md) cover the base game and Space Age. The scripted checks passed on Factorio 2.1.25 in both configurations. They exercise the request logic without automating the game UI.
