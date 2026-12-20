@@ -2,11 +2,21 @@
 
 Click **Ingredient requests** on the shortcut bar (the gear with three arrows). Choose a finished item in an empty logistic slot, enter the quantity and confirm. Click the shortcut again to return to normal requests.
 
+![Ingredient requests enabled on the shortcut bar, highlighted in yellow](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/main/screenshots/shortcut.png)
+
 ## In your inventory
 
 Planning to handcraft **10 transport belts**? Add 10 belts to your personal logistics. The standard recipe makes two belts per craft, so Auto Ingredients requests **5 iron plates and 5 iron gear wheels**.
 
 Already requesting 20 iron plates in that group? The matching request increases to **25** in its original slot. The gears get a free slot.
+
+**Personal logistics**
+
+![Personal logistics with two rows of requests and an empty slot in each row](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/main/screenshots/personal-logistics.png)
+
+**Ingredient requests with legendary quality**
+
+![Four ingredient requests marked with the orange legendary quality badge](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/main/screenshots/quality.png)
 
 ## In a requester chest
 
@@ -19,6 +29,10 @@ The standard recipe also needs sulfuric acid. Fluids are skipped by default. Tur
 With barrel requests enabled, try requesting **solid fuel**. Once the recipes are researched, you can compare the barrel counts for light oil, heavy oil and petroleum gas before choosing.
 
 The new slot stays empty while you decide. Select a recipe, choose **Keep original request** for the finished item, or click **Cancel** to leave the slot empty.
+
+For **100 uranium-238**, the picker shows the ingredients for each recipe and warns that the Kovarex enrichment process consumes more uranium-238 than it returns.
+
+![Recipe choices for 100 uranium-238 with a warning under Kovarex enrichment](https://raw.githubusercontent.com/savva9/AutoIngradients-FactorioMod/main/screenshots/uranium-238.png)
 
 ## Keep your groups organized
 

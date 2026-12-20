@@ -13,6 +13,8 @@ Auto Ingredients is a Factorio 2.1 mod that converts a new logistic request into
 3. Click **Ingredient requests** on the shortcut bar. Look for the gear with three arrows. The button stays highlighted while the mode is on.
 4. Add a new request in an empty slot, set a positive minimum and confirm. Toggle the shortcut off when you want to request finished items again.
 
+![Ingredient requests enabled on the shortcut bar, highlighted in yellow](screenshots/shortcut.png)
+
 ## What changes in the group
 
 These examples use standard recipes. The numbers are request quantities.
@@ -24,6 +26,14 @@ These examples use standard recipes. The numbers are request quantities.
 
 The mod expands one recipe level. For example, the circuits in the second row stay as circuits. Matching requests in the same group increase in place when the item and exact quality match.
 
+**Personal logistics**
+
+![Personal logistics with two rows of requests and an empty slot in each row](screenshots/personal-logistics.png)
+
+**Ingredient requests with legendary quality**
+
+![Four ingredient requests marked with the orange legendary quality badge](screenshots/quality.png)
+
 ## Per-player settings
 
 | Setting | Default | Effect when enabled |
@@ -34,6 +44,10 @@ The mod expands one recipe level. For example, the circuits in the second row st
 ## Recipe selection
 
 When multiple researched recipes have requestable ingredients, the picker previews each option. The new slot stays empty until you choose. **Keep original request** restores the finished item. **Cancel** leaves the slot empty.
+
+For **100 uranium-238**, the picker shows the ingredients for each recipe and warns that the Kovarex enrichment process consumes more uranium-238 than it returns.
+
+![Recipe choices for 100 uranium-238 with a warning under Kovarex enrichment](screenshots/uranium-238.png)
 
 - A single eligible recipe normally applies immediately. Recipes that return no net gain of the requested item still prompt for confirmation.
 - When no recipe is unlocked, the mod tries one fallback recipe. If it finds no requestable ingredients, it keeps the original request.
