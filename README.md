@@ -41,6 +41,8 @@ The mod expands one recipe level. For example, the circuits in the second row st
 | **Fill from the first slot** | Off | Start at the first free slot in the group. Otherwise, start at the slot you selected. Both modes skip occupied slots. |
 | **Request fluids in barrels** | Off | Request whole, normal-quality barrels for supported fluids, rounding up. Other fluids are skipped. |
 
+![Auto Ingredients settings with Request fluids in barrels and Fill from the first slot both unchecked](screenshots/settings.png)
+
 ## Recipe selection
 
 When multiple researched recipes have requestable ingredients, the picker previews each option. The new slot stays empty until you choose. **Keep original request** restores the finished item. **Cancel** leaves the slot empty.
