@@ -1,14 +1,14 @@
 # Auto Ingredients
 
-<img src="AutoIngredients_1.0.0/thumbnail.png" alt="Auto Ingredients" width="112" align="right">
+<img src="AutoIngredients_1.0.1/thumbnail.png" alt="Auto Ingredients" width="112" align="right">
 
 Auto Ingredients is a Factorio 2.1 mod that converts a new logistic request into requests for the recipe’s direct ingredients. It works in personal logistics, requester chests and buffer chests. With Space Age, you can also use it in a space platform hub.
 
-[Download v1.0.0](https://github.com/savva9/AutoIngradients-FactorioMod/releases/download/v1.0.0/AutoIngredients_1.0.0.zip) · [Changelog](AutoIngredients_1.0.0/changelog.txt) · [MIT license](LICENSE)
+[Download v1.0.1](https://github.com/savva9/AutoIngradients-FactorioMod/releases/download/v1.0.1/AutoIngredients_1.0.1.zip) · [Changelog](AutoIngredients_1.0.1/changelog.txt) · [MIT license](LICENSE)
 
 ## Install and try it
 
-1. Download **AutoIngredients_1.0.0.zip** from the release. Keep the archive intact and place it in your Factorio mods folder. The default Windows location is `%APPDATA%\Factorio\mods`.
+1. Download **AutoIngredients_1.0.1.zip** from the release. Keep the archive intact and place it in your Factorio mods folder. The default Windows location is `%APPDATA%\Factorio\mods`.
 2. Restart Factorio and check that **Auto Ingredients** is enabled in **Mods**.
 3. Click **Ingredient requests** on the shortcut bar. Look for the gear with three arrows. The button stays highlighted while the mode is on.
 4. Add a new request in an empty slot, set a positive minimum and confirm. Toggle the shortcut off when you want to request finished items again.
@@ -57,7 +57,7 @@ For **100 uranium-238**, the picker shows the ingredients for each recipe and wa
 
 ## Source and tests
 
-- [Recipe calculations](AutoIngredients_1.0.0/ingredients.lua) cover outputs, quality and barrel conversion.
-- [Request handling](AutoIngredients_1.0.0/control.lua) controls slot placement and merging.
-- [Recipe picker](AutoIngredients_1.0.0/picker.lua) handles previews and selection.
+- [Recipe calculations](AutoIngredients_1.0.1/ingredients.lua) cover outputs, quality and barrel conversion.
+- [Request handling](AutoIngredients_1.0.1/control.lua) controls slot placement and merging.
+- [Recipe picker](AutoIngredients_1.0.1/picker.lua) handles previews and selection.
 - [Test instructions](tests/README.md) cover the base game and Space Age. The scripted checks passed on Factorio 2.1.25 in both configurations. They exercise the request logic without automating the game UI.
